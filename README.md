@@ -1,0 +1,1 @@
+# Pt-4.2-Gesti-d-Usuaris-amb-Navegaci-i-Persist-ncia-en-Mem-riaa
